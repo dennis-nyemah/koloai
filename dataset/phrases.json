@@ -1,0 +1,267 @@
+[
+  {
+    "phrase": "Hello oo",
+    "meaning": "Hello",
+    "category": "greeting"
+  }, 
+  {
+    "phrase": "Hey",
+    "meaning": "Hey",
+    "category": "greeting"
+  },
+  {
+    "phrase": "Your hello oo",
+    "meaning": "Hello to you all",
+    "category": "greeting"
+  },
+  {
+    "phrase": "You alright?",
+    "meaning": "Are you okay?",
+    "category": "greeting"
+  },
+  {
+    "phrase": "How your doing oo?",
+    "meaning": "How are you guys doing?",
+    "category": "greeting"
+  },
+  {
+    "phrase": "Hey bro",
+    "meaning": "Hey bro",
+    "category": "greeting"
+  },
+  {
+    "phrase": "Hi",
+    "meaning": "Hi",
+    "category": "greeting"
+  },
+  {
+    "phrase": "How lay body?",
+    "meaning": "How are you?",
+    "category": "greeting"
+  },
+  {
+    "phrase": "How your body?",
+    "meaning": "How are you?",
+    "category": "greeting"
+  },
+  {
+    "phrase": "How you doing?",
+    "meaning": "How are you doing?",
+    "category": "greeting"
+  },
+  {
+    "phrase": "I tire oo",
+    "meaning": "I am tired",
+    "category": "emotion"
+  },
+  {
+    "phrase": "I feeling really tire",
+    "meaning": "I am feeling really tired", 
+    "category": "emotion"
+  },
+  {
+    "phrase": "I really happy today",
+    "meaning": "I am really happy today",
+    "category": "emotion"
+  },
+  {
+    "phrase": "I really confuse ya",
+    "meaning": "I am really confused",
+    "category": "emotion"
+  },
+  {
+    "phrase": "la thing hard ya",
+    "meaning": "That is difficult",
+    "category": "emotion"
+  },   
+  {
+    "phrase": "It look so",
+    "meaning": "It seems so",
+    "category": "emotion"
+  },
+  {
+    "phrase": "I na understand",
+    "meaning": "I don't understand",
+    "category": "emotion"
+  },
+  {
+    "phrase": "Ah love you",
+    "meaning": "I love you",
+    "category": "emotion"
+  },
+  {
+    "phrase": "cool your temperature down",
+    "meaning": "Relax / calm down",
+    "category": "emotion"
+  },
+  {
+    "phrase": "I na really sure",
+    "meaning": "I’m not very sure",
+    "category": "emotion"
+  },
+  {
+    "phrase": "I tryin small-small",
+    "meaning": "I am getting better gradually",
+    "category": "action"
+  },
+  {
+    "phrase": "I will soon come",
+    "meaning": "I will come soon",
+    "category": "action"
+  },
+  {
+    "phrase": "Small small",
+    "meaning": "Gradually / slowly",
+    "category": "action"
+  },
+  {
+    "phrase": "Talk lay true",
+    "meaning": "Be honest",
+    "category": "action"
+  },
+  {
+    "phrase": "I going na",
+    "meaning": "I am leaving now",
+    "category": "action"
+  },
+  {
+    "phrase": "I coming",
+    "meaning": "I am coming",
+    "category": "action"
+  },
+  {
+    "phrase": "Ah goin hussle",
+    "meaning": "I am going to work/look for my daily needs",
+    "category": "action"
+  },
+  {
+    "phrase": "I na know",
+    "meaning": "I don't know",
+    "category": "action"
+  },
+  {
+    "phrase": "leh go",
+    "meaning": "Let's go",
+    "category": "action"
+  },
+  {
+    "phrase": "You hear me?",
+    "meaning": "Do you understand me?/Do you hear me?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "For true?",
+    "meaning": "Is that true?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "You know it?",
+    "meaning": "Do you know it?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "wetin you say?",
+    "meaning": "What did you say?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "You sure?",
+    "meaning": "Are you sure?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "Wheh play you going?",
+    "meaning": "Where are you going?",
+    "category": "information/question" 
+  },
+  {
+    "phrase": "Da wha you say?",
+    "meaning": "Is that What you said?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "Wha tin you say you doin so?",
+    "meaning": "What are you doing?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "How it happen?",
+    "meaning": "How did it happen?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "Wheh you aeh?",
+    "meaning": "Where are you?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "You coming?",
+    "meaning": "Are you coming?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "Wetin happen?",
+    "meaning": "What happened?",
+    "category": "information/question"
+  },
+  {
+    "phrase": "la network na working",
+    "meaning": "The internet is not working",
+    "category": "problem"
+  },
+  {
+    "phrase": "la tin na working",
+    "meaning": "That is not working",
+    "category": "problem"
+  },
+  {
+    "phrase": "Money business hard",
+    "meaning": "Money is difficult to get",
+    "category": "problem"
+  },
+  {
+    "phrase": "Don't bring it to me",
+    "meaning": "I don't want you troubles",
+    "category": "relationship"
+  },
+  {
+    "phrase": "I na like what you doing.",
+    "meaning": "I don't like what you are doing.",
+    "category": "relationship"
+  },
+  {
+    "phrase": "I na want problem",
+    "meaning": "I don't want trouble",
+    "category": "relationship"
+  },
+  {
+    "phrase": "It look like you na know me hen",
+    "meaning": "It seems like you don't know me",
+    "category": "relationship"
+  },
+  {
+    "phrase": "Me and you na get it",
+    "meaning": "You and I aren't on good terms",
+    "category": "relationship"
+  },
+  {
+    "phrase": "It na between me and you",
+    "meaning": "You and I aren't on good terms",
+    "category": "relationship"
+  },
+  {
+    "phrase": "I will chunck you oh",
+    "meaning": "I will hit you",
+    "category": "relationship"
+  },
+  {
+    "phrase": "I na trust you again",
+    "meaning": "I don't trust you anymore",
+    "category": "relationship"
+  },
+  {
+    "phrase": "My hand inside it",
+    "meaning": "I am involved in the matter",
+    "category": "relationship"
+  }
+]

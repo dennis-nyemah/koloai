@@ -1,0 +1,100 @@
+[
+  {
+    "category": "greeting",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "How la body?"
+      },
+      {
+        "speaker": "bot",
+        "text": "I alright oo, and you?"
+      },
+      {
+        "speaker": "user",
+        "text": "Not bad oo."
+      }
+    ]
+  },
+  {
+    "category": "problem",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "Lay network na working."
+      },
+      {
+        "speaker": "bot",
+        "text": "Again?"
+      },
+      {
+        "speaker": "user",
+        "text": "Yes oo, since lay morning oo."
+      }
+    ]
+  },
+  {
+    "category": "emotion",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "I tire oo."
+      },
+      {
+        "speaker": "bot",
+        "text": "You need to rest small."
+      }
+    ]
+  },
+  {
+    "category": "relationship",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "Me and you na get it."
+      },
+      {
+        "speaker": "bot",
+        "text": "Wetin happen?"
+      },
+      {
+        "speaker": "user",
+        "text": "You na trust me."
+      }
+    ]
+  },
+  {
+    "category": "information/question",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "Wetin happen?"
+      },
+      {
+        "speaker": "bot",
+        "text": "One car make accident on the road."
+      }
+    ]
+  },
+  {
+    "category": "action",
+    "conversation": [
+      {
+        "speaker": "user",
+        "text": "Ba, come leh go."
+      },
+      {
+        "speaker": "bot",
+        "text": "Wait small, I coming."
+      },
+      {
+        "speaker": "user",
+        "text": "Hurry up na."
+      },
+      {
+        "speaker": "bot",
+        "text": "I ready now."
+      }
+    ]
+  }
+]
